@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fernhollow Lawn Co. | Sample design</title>
+<meta name="description" content="Sample website design for a made-up lawn care company in Hollidaysburg, PA.">
+<link rel="icon" href="/favicon-48.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1F5130;--green2:#2C6B40;--leaf:#7DBA5B;--cream:#F7F3E6;--paper:#FFFDF6;--ink:#1B2A1F;--ink2:#4C5A4F;--sun:#F2C14E;--line:#E2DCC8}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:48px;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+.w{max-width:1160px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+
+header.top{background:var(--green);color:var(--cream)}
+header.top .w{display:flex;align-items:center;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Bricolage Grotesque";font-weight:800;font-size:21px;text-decoration:none;letter-spacing:-.02em}
+.logo svg{flex:none}
+.tnav{margin-left:auto;display:flex;gap:24px;font-weight:500;font-size:15px}
+.tnav a{text-decoration:none;opacity:.85}.tnav a:hover{opacity:1}
+.call{background:var(--sun);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none;padding:10px 16px;border-radius:999px;white-space:nowrap}
+
+.hero{background:var(--green);color:var(--cream);position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding-top:48px;padding-bottom:0;min-height:560px}
+.hero .eyebrow{display:inline-block;background:rgba(255,255,255,.1);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;margin-bottom:22px}
+.hero h1{font-size:clamp(40px,5.6vw,72px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--leaf)}
+.hero p.lead{font-size:19px;max-width:30em;margin-top:20px;opacity:.9}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 24px;border-radius:999px;font-size:16px;text-align:center}
+.btn.y{background:var(--sun);color:var(--ink)}
+.btn.o{border:2px solid rgba(247,243,230,.5)}
+.btn.g{background:var(--green);color:var(--cream)}
+.lawn{align-self:end;position:relative}
+.lawn svg{display:block;width:100%;height:auto}
+
+.strip{background:var(--leaf);color:var(--ink);font-weight:600}
+.strip .w{display:flex;flex-wrap:wrap;gap:10px 36px;justify-content:center;padding-top:16px;padding-bottom:16px;font-size:15px}
+.strip span::before{content:"";display:inline-block;width:8px;height:8px;background:var(--green);border-radius:50%;margin-right:10px;vertical-align:middle}
+
+section{padding:96px 0}
+.sh{max-width:640px;margin-bottom:44px}
+.sh .k{font-weight:600;color:var(--green2);font-size:15px;margin-bottom:10px}
+.sh h2{font-size:clamp(32px,4vw,48px);font-weight:800}
+.sh p{color:var(--ink2);margin-top:14px;font-size:18px}
+
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.s{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px 26px 30px}
+.s .ic{width:52px;height:52px;border-radius:14px;background:#E6F0DA;display:grid;place-items:center;margin-bottom:18px}
+.s h3{font-size:22px;font-weight:700}
+.s p{color:var(--ink2);margin-top:8px;font-size:16px}
+.s .when{display:inline-block;margin-top:14px;font-size:13px;font-weight:600;color:var(--green2);background:#EEF4E4;border-radius:999px;padding:4px 10px}
+
+.season{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cal{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.cal>div{padding:26px 24px 30px;border-right:1px solid var(--line)}
+.cal>div:last-child{border-right:0}
+.cal .m{font-family:"Bricolage Grotesque";font-weight:700;font-size:24px}
+.cal .mm{font-size:14px;color:var(--ink2);margin-top:2px}
+.cal ul{list-style:none;padding:0;margin-top:16px}
+.cal li{padding:8px 0;border-top:1px dashed var(--line);font-size:15.5px}
+.cal .bar{height:8px;border-radius:99px;margin-top:16px}
+
+.area .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.towns span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:500;font-size:15px}
+.map{background:var(--green);border-radius:24px;padding:24px;aspect-ratio:4/3}
+.map svg{width:100%;height:100%;display:block}
+
+.est{background:var(--green);color:var(--cream)}
+.est .w{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.est .sh .k{color:var(--leaf)}.est .sh p{color:rgba(247,243,230,.8)}
+.contact p{margin-top:10px;font-size:17px}
+.contact a{font-weight:600}
+form{background:var(--paper);color:var(--ink);border-radius:24px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:14px;font-weight:600}
+input,select,textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.full{grid-column:1/-1}
+form .btn{border:0;cursor:pointer;font-family:inherit;width:100%}
+.msg{grid-column:1/-1;background:#EEF4E4;border-radius:12px;padding:12px 14px;font-size:15px;font-weight:500;display:none}
+.msg.on{display:block}
+
+footer{padding:40px 0;font-size:15px;color:var(--ink2)}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+
+.sample{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#111;color:#eee;font:500 13px/1.3 system-ui,sans-serif;text-align:center;padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+.sample a{color:#9fe8bf}
+
+@media (max-width:900px){
+ .tnav{display:none}
+ .call{margin-left:auto}
+ .hero .w,.area .w,.est .w{grid-template-columns:1fr}
+ .hero .w{min-height:0;padding-top:36px}
+ .svc{grid-template-columns:1fr}
+ .cal{grid-template-columns:1fr 1fr}
+ .cal>div:nth-child(2){border-right:0}
+ .cal>div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ section{padding:72px 0}
+}
+@media (max-width:520px){
+ .w{padding:0 20px}
+ .logo{font-size:18px}.logo .nm2{display:none}
+ .call{padding:9px 12px;font-size:14px}
+ .cal{grid-template-columns:1fr}
+ .cal>div{border-right:0;border-bottom:1px solid var(--line)}
+ .cal>div:last-child{border-bottom:0}
+ form{grid-template-columns:1fr;padding:22px}
+ .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="logo" href="#top" aria-label="Fernhollow Lawn Co. home">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#7DBA5B"/><path d="M8 25c3-1 4-6 4-10m3 10c1-4 1-9 0-13m4 13c1-4 3-8 6-11m-17 11h18" stroke="#1F5130" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+    <span>Fernhollow<span class="nm2"> Lawn Co.</span></span>
+  </a>
+  <nav class="tnav" aria-label="Main"><a href="#services">Services</a><a href="#season">The season</a><a href="#area">Where we mow</a><a href="#estimate">Free estimate</a></nav>
+  <a class="call" href="tel:+18145550142">(814) 555-0142</a>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0"><div class="w">
+  <div style="padding-bottom:56px">
+    <span class="eyebrow">Weekly mowing in Hollidaysburg and nearby</span>
+    <h1>Same crew, same day, <em>every week.</em></h1>
+    <p class="lead">Mowing, edging, and cleanups for homes around Hollidaysburg. We show up on your day, we close the gate, and you never have to think about the lawn.</p>
+    <div class="btns"><a class="btn y" href="#estimate">Get a free estimate</a><a class="btn o" href="tel:+18145550142">Call (814) 555-0142</a></div>
+  </div>
+  <div class="lawn" aria-hidden="true">
+    <svg viewBox="0 0 560 420">
+      <circle cx="430" cy="90" r="46" fill="#F2C14E"/>
+      <path d="M0 210 C120 170 220 190 300 200 S470 170 560 185 V420 H0Z" fill="#2C6B40"/>
+      <g clip-path="url(#yard)">
+        <path d="M0 250 C140 225 260 232 560 236 V420 H0Z" fill="#7DBA5B"/>
+        <g opacity=".55">
+          <path d="M-40 420 L110 240 L170 240 L20 420Z" fill="#8FCB6B"/>
+          <path d="M100 420 L230 240 L290 240 L160 420Z" fill="#8FCB6B"/>
+          <path d="M240 420 L350 240 L410 240 L300 420Z" fill="#8FCB6B"/>
+          <path d="M380 420 L470 240 L530 240 L440 420Z" fill="#8FCB6B"/>
+          <path d="M520 420 L590 240 L650 240 L580 420Z" fill="#8FCB6B"/>
+        </g>
+      </g>
+      <defs><clipPath id="yard"><path d="M0 250 C140 225 260 232 560 236 V420 H0Z"/></clipPath></defs>
+      <g fill="#1F5130"><circle cx="70" cy="196" r="30"/><circle cx="104" cy="186" r="38"/><rect x="98" y="200" width="8" height="40"/><circle cx="500" cy="196" r="26"/><rect x="497" y="206" width="6" height="34"/></g>
+      <g transform="translate(250 268)">
+        <rect x="0" y="34" width="120" height="58" rx="4" fill="#FFFDF6"/>
+        <path d="M-10 38 L60 -6 L130 38Z" fill="#B5543B"/>
+        <rect x="48" y="58" width="24" height="34" fill="#1F5130"/>
+        <rect x="14" y="50" width="22" height="18" fill="#BFE0A8"/><rect x="84" y="50" width="22" height="18" fill="#BFE0A8"/>
+      </g>
+      <g transform="translate(120 330)">
+        <rect x="0" y="0" width="64" height="30" rx="6" fill="#F2C14E"/>
+        <rect x="-6" y="28" width="76" height="8" rx="3" fill="#1B2A1F"/>
+        <circle cx="10" cy="40" r="8" fill="#1B2A1F"/><circle cx="56" cy="40" r="8" fill="#1B2A1F"/>
+        <path d="M60 2 L96 -34" stroke="#1B2A1F" stroke-width="5" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </div>
+</div></section>
+
+<div class="strip"><div class="w"><span>Free estimates</span><span>Weekly or every other week</span><span>Insured</span><span>Text when we are on the way</span></div></div>
+
+<section id="services"><div class="w">
+  <div class="sh"><p class="k">Services</p><h2>Everything the yard needs, April to November.</h2><p>Pick what you want. We will tell you what we would skip.</p></div>
+  <div class="svc">
+    <div class="s"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 22h20M6 22V12m5 10V8m5 14V10m5 12V6" stroke="#1F5130" stroke-width="2.4" stroke-linecap="round"/></svg></div><h3>Weekly mowing</h3><p>Mowed, trimmed, edged along the walks, and blown clean. Same day every week.</p><span class="when">April to October</span></div>
+    <div class="s"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M4 20c4-8 10-12 18-14-2 8-6 14-14 18" stroke="#1F5130" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div><h3>Spring and fall cleanup</h3><p>Leaves, sticks, and beds cleared out, and the first or last cut of the year.</p><span class="when">April and November</span></div>
+    <div class="s"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 18c3-3 6-3 10 0s7 3 10 0M3 12c3-3 6-3 10 0s7 3 10 0" stroke="#1F5130" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div><h3>Mulch and beds</h3><p>Fresh edges cut by hand and a clean layer of mulch, in the color you pick.</p><span class="when">May</span></div>
+    <div class="s"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="7" cy="8" r="2" fill="#1F5130"/><circle cx="15" cy="8" r="2" fill="#1F5130"/><circle cx="11" cy="15" r="2" fill="#1F5130"/><circle cx="19" cy="15" r="2" fill="#1F5130"/><circle cx="7" cy="21" r="2" fill="#1F5130"/><circle cx="15" cy="21" r="2" fill="#1F5130"/></svg></div><h3>Aeration and overseeding</h3><p>For the thin spots and the clay. Done in early fall, when the seed actually takes.</p><span class="when">September</span></div>
+    <div class="s"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M5 4h16v6H5zM13 10v12M9 22h8" stroke="#1F5130" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div><h3>Hedge and shrub trimming</h3><p>Shaped twice a year so the front of the house stays tidy.</p><span class="when">June and September</span></div>
+    <div class="s"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M4 22V10l9-6 9 6v12z M10 22v-7h6v7" stroke="#1F5130" stroke-width="2.4" fill="none" stroke-linejoin="round"/></svg></div><h3>Vacation and rental care</h3><p>Away for the summer, or renting the place out? We keep it looking lived in.</p><span class="when">Any week</span></div>
+  </div>
+</div></section>
+
+<section id="season" class="season"><div class="w">
+  <div class="sh"><p class="k">The season</p><h2>What happens when.</h2><p>Central Pennsylvania grass has a calendar. We work to it.</p></div>
+  <div class="cal">
+    <div><p class="m">Spring</p><p class="mm">April and May</p><div class="bar" style="background:#BFE0A8"></div><ul><li>Cleanup and first cut</li><li>Bed edging</li><li>Mulch</li></ul></div>
+    <div><p class="m">Summer</p><p class="mm">June to August</p><div class="bar" style="background:#7DBA5B"></div><ul><li>Weekly mowing</li><li>Cut higher in the heat</li><li>Hedges in June</li></ul></div>
+    <div><p class="m">Fall</p><p class="mm">September and October</p><div class="bar" style="background:#F2C14E"></div><ul><li>Aeration and seed</li><li>Hedges again</li><li>Leaf pickup starts</li></ul></div>
+    <div><p class="m">Late fall</p><p class="mm">November</p><div class="bar" style="background:#B5543B"></div><ul><li>Final leaf cleanup</li><li>Last cut of the year</li><li>Book next spring</li></ul></div>
+  </div>
+</div></section>
+
+<section id="area" class="area"><div class="w">
+  <div>
+    <div class="sh" style="margin-bottom:0"><p class="k">Where we mow</p><h2>Hollidaysburg and about twenty minutes around it.</h2><p>Not sure if you are on the route? Send your address and we will tell you.</p></div>
+    <div class="towns"><span>Hollidaysburg</span><span>Duncansville</span><span>Frankstown</span><span>Newry</span><span>East Freedom</span><span>Altoona</span></div>
+  </div>
+  <div class="map" aria-hidden="true">
+    <svg viewBox="0 0 400 300">
+      <g stroke="#2C6B40" stroke-width="1">
+        <path d="M0 60H400M0 120H400M0 180H400M0 240H400M80 0V300M160 0V300M240 0V300M320 0V300"/>
+      </g>
+      <circle cx="200" cy="160" r="110" fill="#7DBA5B" opacity=".18"/>
+      <circle cx="200" cy="160" r="110" fill="none" stroke="#7DBA5B" stroke-width="2" stroke-dasharray="6 6"/>
+      <path d="M30 250 C120 200 160 180 200 160 S300 90 380 40" stroke="#F7F3E6" stroke-width="5" fill="none" opacity=".5"/>
+      <g font-family="Figtree,sans-serif" font-size="13" font-weight="600" fill="#F7F3E6">
+        <circle cx="200" cy="160" r="8" fill="#F2C14E"/><text x="214" y="165">Hollidaysburg</text>
+        <circle cx="150" cy="200" r="5"/><text x="96" y="222">Duncansville</text>
+        <circle cx="258" cy="208" r="5"/><text x="268" y="213">Frankstown</text>
+        <circle cx="168" cy="98" r="5"/><text x="124" y="88">Altoona</text>
+        <circle cx="250" cy="250" r="5"/><text x="226" y="275">Newry</text>
+        <circle cx="120" cy="140" r="5"/><text x="40" y="132">East Freedom</text>
+      </g>
+    </svg>
+  </div>
+</div></section>
+
+<section id="estimate" class="est"><div class="w">
+  <div>
+    <div class="sh"><p class="k">Free estimate</p><h2>Tell us about the yard.</h2><p>We will drive by, measure it, and send you a weekly price. Usually within two days.</p></div>
+    <div class="contact">
+      <p>Call or text <a href="tel:+18145550142">(814) 555-0142</a></p>
+      <p>Email <a href="mailto:hello@example.com">hello@example.com</a></p>
+      <p>Monday to Saturday, 7 to 6</p>
+    </div>
+  </div>
+  <form id="f" novalidate>
+    <label>Name<input name="name" autocomplete="name"></label>
+    <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+    <label class="full">Street address<input name="address" autocomplete="street-address"></label>
+    <label class="full">What do you need?
+      <select name="need"><option>Weekly mowing</option><option>Every other week</option><option>Spring or fall cleanup</option><option>Mulch and beds</option><option>Aeration and overseeding</option><option>Something else</option></select>
+    </label>
+    <label class="full">Anything we should know?<textarea name="notes" placeholder="Dog in the back yard, gate code, steep hill..."></textarea></label>
+    <div class="full"><button class="btn g" type="submit">Send my request</button></div>
+    <p class="msg" id="m" role="status">Sample only. This form does not send anything.</p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="w"><span>Fernhollow Lawn Co. &middot; Hollidaysburg, PA</span><span><a href="tel:+18145550142">(814) 555-0142</a> &middot; <a href="mailto:hello@example.com">hello@example.com</a></span></div></footer>
+
+<div class="sample" role="note">Sample design by <a href="/websites/">Unvent Automations</a>. This business is made up.</div>
+<script>
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();document.getElementById("m").classList.add("on")});
+</script>
+</body>
+</html>
