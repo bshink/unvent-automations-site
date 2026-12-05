@@ -9,216 +9,175 @@
 <link rel="icon" href="/favicon-48.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#F5EFE4;--paper2:#EDE4D3;--card:#FBF8F2;--ink:#2A211C;--ink2:#6A5D53;--brick:#A2432A;--brick2:#83341F;--sage:#8A9A7E;--line:#DDD2BF}
+:root{--plaster:#f5f2ec;--ink:#24221f;--ink2:#6b665e;--line:#d9d3c8;--clay:#94442c}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--paper);color:var(--ink);font:17px/1.65 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:48px;overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--plaster);color:var(--ink);font:17px/1.65 Karla,system-ui,sans-serif;padding-bottom:48px;overflow-x:clip}
 a{color:inherit}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
-.w{max-width:1140px;margin:0 auto;padding:0 28px}
-:focus-visible{outline:2px solid var(--brick);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:-.01em}
+.w{max-width:1064px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
 
-header.top .w{display:flex;align-items:center;gap:24px;height:84px}
-.logo{text-decoration:none;font-family:Fraunces,serif;font-size:24px;letter-spacing:-.01em;line-height:1}
-.logo span{display:block;font-family:"Inter Tight";font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink2);margin-top:5px}
-.tnav{margin-left:auto;display:flex;gap:28px;font-size:15px}
-.tnav a{text-decoration:none;color:var(--ink2)}.tnav a:hover{color:var(--ink)}
-.call{text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--ink);padding:10px 16px;border-radius:2px;white-space:nowrap}
-.call:hover{background:var(--ink);color:var(--paper)}
+header .w{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding-top:26px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.name{font-family:Newsreader,serif;font-size:24px;text-decoration:none}
+header nav{display:flex;gap:26px;font-size:15px;color:var(--ink2)}
+header nav a{text-decoration:none}
+header nav a:hover{color:var(--ink)}
 
-.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:40px;padding-bottom:96px}
-.hero .k{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--brick)}
-.hero h1{font-size:clamp(42px,5.4vw,70px);margin-top:18px}
-.hero h1 em{font-style:italic;color:var(--brick)}
-.hero p{color:var(--ink2);font-size:19px;margin-top:22px;max-width:28em}
-.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px;align-items:center}
-.btn{display:inline-block;text-decoration:none;background:var(--brick);color:#FBF8F2;font-weight:600;font-size:16px;padding:15px 26px;border-radius:2px;border:0;cursor:pointer;font-family:inherit;text-align:center}
-.btn:hover{background:var(--brick2)}
-.tl{font-weight:500;text-decoration:none;border-bottom:1px solid var(--ink2);padding-bottom:2px}
-.art{position:relative;aspect-ratio:4/5;border-radius:2px;overflow:hidden;background:var(--paper2)}
-.art svg{display:block;width:100%;height:100%}
-.art .lbl{position:absolute;left:16px;bottom:16px;background:var(--card);font-size:13px;padding:8px 12px;color:var(--ink2)}
+.intro{display:grid;grid-template-columns:1fr 1.9fr;gap:40px;padding-top:48px;align-items:end}
+.intro h1{font-size:clamp(34px,4.2vw,50px)}
+.intro p{color:var(--ink2);margin-top:18px}
+.intro a{display:inline-block;margin-top:22px;color:var(--clay);font-weight:600;text-decoration-thickness:1px;text-underline-offset:4px}
+.intro figcaption,.cap{font-size:14px;color:var(--ink2);margin-top:8px}
 
-.band{background:var(--ink);color:var(--paper)}
-.band .w{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
-.band .w>div{padding:34px 28px 36px;border-left:1px solid rgba(245,239,228,.15)}
-.band .w>div:first-child{border-left:0;padding-left:0}
-.band h3{font-size:26px}
-.band p{color:#CBBFB1;font-size:16px;margin-top:8px}
+section{padding:88px 0}
+.kicker{font-size:14px;color:var(--ink2);margin-bottom:10px}
+h2{font-size:clamp(28px,3.2vw,38px);margin-bottom:16px}
 
-section{padding:110px 0}
-.sh{max-width:620px;margin-bottom:52px}
-.sh .k{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--brick)}
-.sh h2{font-size:clamp(34px,4.2vw,54px);margin-top:14px}
-.sh p{color:var(--ink2);font-size:18px;margin-top:16px}
+.case{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px}
+.case .text{grid-column:1;grid-row:1 / span 2}
+.case .text p{margin-bottom:14px}
+.facts{border-top:1px solid var(--ink);margin-top:26px;font-size:15px}
+.facts div{display:flex;justify-content:space-between;gap:20px;padding:9px 0;border-bottom:1px solid var(--line)}
+.facts span{color:var(--ink2)}
+.case .a{grid-column:2;grid-row:1}
+.case .b{grid-column:2;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:20px}
 
-.rooms{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.room{background:var(--card);border:1px solid var(--line)}
-.room .pic{aspect-ratio:16/10;border-bottom:1px solid var(--line);overflow:hidden}
-.room .pic svg{display:block;width:100%;height:100%}
-.room .b{padding:28px 30px 32px}
-.room h3{font-size:32px}
-.room ul{list-style:none;padding:0;margin-top:16px}
-.room li{padding:10px 0;border-top:1px solid var(--line);color:var(--ink2);font-size:16px}
+.quote{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:56px 0}
+.quote blockquote{font-family:Newsreader,serif;font-size:clamp(24px,2.8vw,32px);line-height:1.3;max-width:780px}
+.quote cite{display:block;font-style:normal;font-size:15px;color:var(--ink2);margin-top:16px}
 
-.process{background:var(--paper2)}
-.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:p}
-.proc>div{counter-increment:p;border-top:2px solid var(--ink);padding-top:22px}
-.proc>div::before{content:counter(p);font-family:Fraunces,serif;font-size:44px;color:var(--brick);line-height:1;display:block;margin-bottom:14px}
-.proc h3{font-size:24px}
-.proc p{color:var(--ink2);font-size:16px;margin-top:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.two ul{list-style:none;padding:0;margin-top:14px}
+.two li{padding:10px 0;border-bottom:1px solid var(--line)}
 
-.quote{text-align:center}
-.quote blockquote{font-family:Fraunces,serif;font-size:clamp(26px,3.2vw,40px);line-height:1.25;max-width:22em;margin:0 auto;letter-spacing:-.015em}
-.quote p{color:var(--ink2);margin-top:20px;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:28px}
+.steps h3{font-size:22px;margin:6px 0 8px}
+.steps span{font-size:14px;color:var(--clay);font-weight:600}
+.steps p{font-size:16px;color:var(--ink2)}
 
-.est .w{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:start}
-.est .c{margin-top:28px;font-size:17px}
-.est .c p+p{margin-top:6px}
-.est .c a{font-weight:600}
-form{background:var(--card);border:1px solid var(--line);padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
-label{display:block;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
-input,select,textarea{display:block;width:100%;margin-top:7px;font:inherit;font-size:16px;letter-spacing:0;text-transform:none;color:var(--ink);padding:12px 0;border:0;border-bottom:1px solid #BFB09A;background:transparent;border-radius:0}
-select{padding:12px 4px}
-textarea{min-height:90px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--brick)}
-.full{grid-column:1/-1}
-form .btn{width:100%}
-.msg{grid-column:1/-1;background:var(--paper2);padding:12px 16px;font-size:15px;display:none}
-.msg.on{display:block}
-
-footer{border-top:1px solid var(--line);padding:36px 0;color:var(--ink2);font-size:15px}
-footer .w{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
-
+.contact{background:#ebe6dd}
+.contact .w{display:grid;grid-template-columns:1fr 1.2fr;gap:56px}
+.contact p{color:var(--ink2)}
+form{display:grid;gap:16px}
+label{font-size:14px;display:grid;gap:4px;color:var(--ink2)}
+input,select,textarea{font:inherit;font-size:16px;padding:10px 0;border:0;border-bottom:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:0;width:100%}
+textarea{min-height:80px}
+form button{justify-self:start;font:inherit;font-weight:600;background:var(--ink);color:var(--plaster);border:0;padding:13px 24px;cursor:pointer}
+.fine{font-size:13px}
+footer{padding:28px 0;font-size:14px;color:var(--ink2)}
 .sample{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#111;color:#eee;font:500 13px/1.3 system-ui,sans-serif;text-align:center;padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
-.sample a{color:#9fe8bf}
 
-@media (max-width:900px){
- .tnav{display:none}.call{margin-left:auto}
- .hero .w,.rooms,.est .w{grid-template-columns:1fr}
- .hero .w{padding-top:20px;padding-bottom:72px;gap:40px}
- .art{aspect-ratio:4/3}
- .band .w{grid-template-columns:1fr}
- .band .w>div{border-left:0;padding:24px 0;border-top:1px solid rgba(245,239,228,.15)}
- .band .w>div:first-child{border-top:0}
- .proc{grid-template-columns:1fr 1fr}
- section{padding:76px 0}
+@media (max-width:820px){
+  header nav{display:none}
+  .intro,.two,.contact .w{grid-template-columns:1fr;gap:28px}
+  .intro{padding-top:28px}
+  .intro figure{order:-1}
+  section{padding:60px 0}
+  .case{grid-template-columns:1fr}
+  .case .text,.case .a,.case .b{grid-column:1;grid-row:auto}
+  .steps{grid-template-columns:1fr 1fr}
 }
-@media (max-width:520px){
- .w{padding:0 20px}
- .logo{font-size:20px}.logo span{font-size:10px;letter-spacing:.2em}
- .call{padding:9px 12px;font-size:14px}
- .proc{grid-template-columns:1fr}
- form{grid-template-columns:1fr;padding:22px}
- .btn{width:100%}
- .room .b{padding:22px}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="top"><div class="w">
-  <a class="logo" href="#top">Brickyard<span>Kitchen &amp; Bath</span></a>
-  <nav class="tnav" aria-label="Main"><a href="#rooms">Kitchens and baths</a><a href="#process">How it goes</a><a href="#estimate">Start a project</a></nav>
-  <a class="call" href="tel:+18145550113">(814) 555-0113</a>
+<header><div class="w">
+  <a class="name" href="#">Brickyard Kitchen &amp; Bath</a>
+  <nav><a href="#linn">A recent kitchen</a><a href="#rooms">What we do</a><a href="#how">How it goes</a><a href="#visit">Design visit</a></nav>
 </div></header>
 
-<main id="top">
-<section class="hero" style="padding:0"><div class="w">
+<div class="w intro">
   <div>
-    <p class="k">Remodeling in Bellefonte, PA</p>
-    <h1>The room you use every day, <em>finally</em> done right.</h1>
-    <p>Kitchens and bathrooms for older Centre County homes. One crew from demolition to the last bead of caulk, and a schedule you get in writing.</p>
-    <div class="btns"><a class="btn" href="#estimate">Book a free design visit</a><a class="tl" href="#process">How a remodel goes</a></div>
+    <h1>Kitchens and baths for old Centre County houses.</h1>
+    <p>One small crew from demolition to the last bead of caulk, and a schedule you get in writing before we start.</p>
+    <a href="#visit">Book a design visit</a>
   </div>
-  <div class="art" aria-hidden="true">
-    <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
-      <defs>
-        <pattern id="sub" width="40" height="20" patternUnits="userSpaceOnUse"><rect width="40" height="20" fill="#F3EDE2"/><path d="M0 0.5H40M0 10.5H40M20 0V10M0 10V20M40 10V20" stroke="#D8CCB7" stroke-width="1"/></pattern>
-      </defs>
-      <rect width="400" height="500" fill="url(#sub)"/>
-      <rect x="0" y="0" width="400" height="150" fill="#EDE4D3"/>
-      <g fill="#8A9A7E"><rect x="30" y="20" width="160" height="110"/><rect x="210" y="20" width="160" height="110"/></g>
-      <g stroke="#73836A" stroke-width="2" fill="none"><rect x="42" y="32" width="64" height="86"/><rect x="114" y="32" width="64" height="86"/><rect x="222" y="32" width="64" height="86"/><rect x="294" y="32" width="64" height="86"/></g>
-      <g fill="#C9A35C"><rect x="98" y="70" width="3" height="16"/><rect x="119" y="70" width="3" height="16"/><rect x="278" y="70" width="3" height="16"/><rect x="299" y="70" width="3" height="16"/></g>
-      <path d="M150 240 h100 l-10 50 h-80z" fill="#2A211C" opacity=".08"/>
-      <path d="M200 150 v40" stroke="#2A211C" stroke-width="2"/><path d="M170 190 h60 l-8 22 h-44z" fill="#2A211C"/>
-      <rect x="0" y="330" width="400" height="16" fill="#E9E2D6"/>
-      <rect x="0" y="346" width="400" height="154" fill="#8A9A7E"/>
-      <g stroke="#73836A" stroke-width="2" fill="none"><rect x="20" y="362" width="110" height="120"/><rect x="145" y="362" width="110" height="120"/><rect x="270" y="362" width="110" height="120"/></g>
-      <g fill="#C9A35C"><rect x="60" y="372" width="30" height="3"/><rect x="185" y="372" width="30" height="3"/><rect x="310" y="372" width="30" height="3"/></g>
-      <path d="M240 330 v-34 a16 16 0 0 1 32 0" stroke="#C9A35C" stroke-width="5" fill="none" stroke-linecap="round"/>
-      <rect x="230" y="320" width="66" height="10" fill="#DDD2BF"/>
-      <g transform="translate(70 270)"><path d="M0 60 h44 l-6 -40 h-32z" fill="#A2432A"/><path d="M22 20 c-10 -20 -4 -36 6 -40 c4 14 -2 28 -6 40z M22 20 c10 -16 22 -20 30 -16 c-8 12 -20 16 -30 16z" fill="#73836A"/></g>
-    </svg>
-    <span class="lbl">Illustration</span>
-  </div>
-</div></section>
+  <figure>
+    <img src="kitchen.webp" width="1536" height="1024" alt="A finished kitchen with green lower cabinets, open oak shelves, and white tile">
+    <figcaption>Linn Street, Bellefonte. Finished in October.</figcaption>
+  </figure>
+</div>
 
-<div class="band"><div class="w">
-  <div><h3>One crew</h3><p>The people who tear it out are the people who build it back.</p></div>
-  <div><h3>A written schedule</h3><p>Every step dated before we start, and updated when anything moves.</p></div>
-  <div><h3>A clean house</h3><p>Dust walls up, floors covered, and the site swept every evening.</p></div>
-</div></div>
-
-<section id="rooms"><div class="w">
-  <div class="sh"><p class="k">What we remodel</p><h2>Two rooms. That is all we do.</h2><p>Staying small is how the same people stay on your job start to finish.</p></div>
-  <div class="rooms">
-    <article class="room">
-      <div class="pic" aria-hidden="true"><svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice"><rect width="480" height="300" fill="#EDE4D3"/><rect x="40" y="40" width="400" height="80" fill="#A2432A"/><g stroke="#83341F" stroke-width="2"><path d="M140 40v80M240 40v80M340 40v80"/></g><rect x="0" y="180" width="480" height="14" fill="#DDD2BF"/><rect x="0" y="194" width="480" height="106" fill="#2A211C"/><g stroke="#4A3C33" stroke-width="2" fill="none"><rect x="30" y="206" width="120" height="80"/><rect x="180" y="206" width="120" height="80"/><rect x="330" y="206" width="120" height="80"/></g><g fill="#C9A35C"><rect x="75" y="216" width="30" height="3"/><rect x="225" y="216" width="30" height="3"/><rect x="375" y="216" width="30" height="3"/></g></svg></div>
-      <div class="b"><h3>Kitchens</h3><ul><li>Cabinets, counters, and backsplash</li><li>Layouts opened up, walls moved</li><li>Lighting, outlets, and plumbing brought up to code</li><li>Floors that run through to the next room</li></ul></div>
-    </article>
-    <article class="room">
-      <div class="pic" aria-hidden="true"><svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice"><defs><pattern id="hex" width="24" height="14" patternUnits="userSpaceOnUse"><rect width="24" height="14" fill="#FBF8F2"/><path d="M0 7 L6 0 H18 L24 7 L18 14 H6Z" fill="none" stroke="#DDD2BF"/></pattern></defs><rect width="480" height="300" fill="url(#hex)"/><rect x="0" y="0" width="480" height="150" fill="#8A9A7E"/><rect x="170" y="30" width="140" height="100" rx="70" fill="#F5EFE4" stroke="#C9A35C" stroke-width="4"/><rect x="150" y="150" width="180" height="22" fill="#F5EFE4"/><rect x="160" y="172" width="160" height="70" fill="#A2432A"/><path d="M240 150 v-18 h16" stroke="#C9A35C" stroke-width="4" fill="none"/></svg></div>
-      <div class="b"><h3>Bathrooms</h3><ul><li>Walk-in showers and tile, floor to ceiling</li><li>Tubs out, or new tubs in</li><li>Vanities, mirrors, and storage</li><li>Grab bars and lower thresholds, if you want them</li></ul></div>
-    </article>
-  </div>
-</div></section>
-
-<section id="process" class="process"><div class="w">
-  <div class="sh"><p class="k">How it goes</p><h2>From the first visit to the last walk-through.</h2></div>
-  <div class="proc">
-    <div><h3>Design visit</h3><p>We come out, measure, and listen. No charge.</p></div>
-    <div><h3>Drawings and a price</h3><p>A layout you can see and a written price, line by line.</p></div>
-    <div><h3>The build</h3><p>A dated schedule and one person to text the whole way through.</p></div>
-    <div><h3>Walk-through</h3><p>We go room by room with you and fix anything on the list.</p></div>
-  </div>
-</div></section>
-
-<section class="quote"><div class="w">
-  <blockquote>Old houses have opinions. We find out what they are before we start, not halfway through.</blockquote>
-  <p>From the crew at Brickyard</p>
-</div></section>
-
-<section id="estimate" class="est" style="padding-top:0"><div class="w">
-  <div>
-    <div class="sh" style="margin-bottom:0"><p class="k">Start a project</p><h2>Book a free design visit.</h2><p>Tell us which room and what is not working. We call back to set a time.</p></div>
-    <div class="c">
-      <p><a href="tel:+18145550113">(814) 555-0113</a></p>
-      <p><a href="mailto:studio@example.com">studio@example.com</a></p>
-      <p>Bellefonte, State College, Pleasant Gap, and Milesburg</p>
+<section id="linn"><div class="w">
+  <p class="kicker">A recent kitchen</p>
+  <div class="case">
+    <div class="text">
+      <h2>The Linn Street kitchen</h2>
+      <p>A 1924 foursquare with a kitchen last touched in the eighties. The owners wanted it to look like it belonged to the house, not to a showroom.</p>
+      <p>We took out the wall to the old pantry, moved the sink under the window, and found knob-and-tube wiring behind the plaster on day two. That went on the schedule the same afternoon, with the price, before anything else moved.</p>
+      <p>Cabinets are inset and painted, counters are soapstone, and the shelves came from a white oak the owners' neighbor had taken down.</p>
+      <div class="facts">
+        <div><span>Length</span>7 weeks, as scheduled</div>
+        <div><span>Walls moved</span>1</div>
+        <div><span>Surprises</span>Old wiring, found day two</div>
+        <div><span>Kept</span>Original window and trim</div>
+      </div>
+    </div>
+    <figure class="a"><img src="gutted.webp" width="1536" height="1024" alt="The kitchen opened to the studs during the remodel" loading="lazy"><p class="cap">Week two, walls open.</p></figure>
+    <div class="b">
+      <figure><img src="detail.webp" width="1024" height="1024" alt="A painted cabinet drawer with an aged brass pull" loading="lazy"><p class="cap">Inset drawers, unlacquered brass.</p></figure>
+      <figure><img src="bath.webp" width="1100" height="1650" alt="A small renovated bathroom with green tile in the shower" loading="lazy"><p class="cap">The upstairs bath, the following spring.</p></figure>
     </div>
   </div>
-  <form id="f" novalidate>
-    <label>Name<input name="name" autocomplete="name"></label>
-    <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
-    <label class="full">Email<input name="email" type="email" autocomplete="email"></label>
-    <label>Room<select name="room"><option>Kitchen</option><option>Bathroom</option><option>Both</option></select></label>
-    <label>When<select name="when"><option>As soon as possible</option><option>In the next few months</option><option>Just planning</option></select></label>
-    <label class="full">What is not working?<textarea name="notes" placeholder="Not enough counter space, tub we never use..."></textarea></label>
-    <div class="full"><button class="btn" type="submit">Request a design visit</button></div>
-    <p class="msg" id="m" role="status">Sample only. This form does not send anything.</p>
+</div></section>
+
+<div class="w quote">
+  <blockquote>"They told us about the wiring the day they found it, with a number, and still finished the week they said they would."</blockquote>
+  <cite>The owners, Linn Street</cite>
+</div>
+
+<section id="rooms"><div class="w two">
+  <div>
+    <h2>Kitchens</h2>
+    <ul>
+      <li>Cabinets, counters, and backsplash</li>
+      <li>Layouts opened up, walls moved</li>
+      <li>Wiring and plumbing brought up to code</li>
+      <li>Floors that run through to the next room</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Bathrooms</h2>
+    <ul>
+      <li>Walk-in showers and tile, floor to ceiling</li>
+      <li>Tubs out, or new tubs in</li>
+      <li>Vanities, mirrors, and storage</li>
+      <li>Grab bars and lower thresholds, if you want them</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="how" style="padding-top:0"><div class="w">
+  <h2>How a remodel goes</h2>
+  <div class="steps">
+    <div><span>1</span><h3>Design visit</h3><p>We come out, measure, and listen. No charge.</p></div>
+    <div><span>2</span><h3>Drawings and a price</h3><p>A layout you can see and a written price, line by line.</p></div>
+    <div><span>3</span><h3>The build</h3><p>A dated schedule and one person to text the whole way through.</p></div>
+    <div><span>4</span><h3>Walk-through</h3><p>Room by room with you, and we fix anything on the list.</p></div>
+  </div>
+</div></section>
+
+<section id="visit" class="contact"><div class="w">
+  <div>
+    <h2>Book a design visit</h2>
+    <p>Tell us which room and what isn't working. We'll call back to set a time.</p>
+    <p style="margin-top:18px"><a href="tel:+18145550113">(814) 555-0113</a><br><a href="mailto:studio@example.com">studio@example.com</a><br>Bellefonte, State College, Pleasant Gap, and Milesburg</p>
+  </div>
+  <form onsubmit="return false">
+    <label>Name<input autocomplete="name"></label>
+    <label>Phone<input type="tel" autocomplete="tel"></label>
+    <label>Which room?<select><option>Kitchen</option><option>Bathroom</option><option>Both</option></select></label>
+    <label>When are you hoping to start?<select><option>As soon as possible</option><option>In the next few months</option><option>Just planning</option></select></label>
+    <label>What isn't working?<textarea></textarea></label>
+    <button type="submit">Request a visit</button>
+    <p class="fine">Sample only. This form does not send anything.</p>
   </form>
 </div></section>
-</main>
 
-<footer><div class="w"><span>Brickyard Kitchen &amp; Bath &middot; Bellefonte, PA</span><span><a href="tel:+18145550113">(814) 555-0113</a> &middot; <a href="mailto:studio@example.com">studio@example.com</a></span></div></footer>
-
+<footer><div class="w">Brickyard Kitchen &amp; Bath · Bellefonte, PA · (814) 555-0113</div></footer>
 <div class="sample" role="note">Sample design by <a href="/websites/">Unvent Automations</a>. This business is made up.</div>
-<script>
-document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();document.getElementById("m").classList.add("on")});
-</script>
 </body>
 </html>

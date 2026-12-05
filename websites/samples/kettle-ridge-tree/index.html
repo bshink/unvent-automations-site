@@ -9,240 +9,181 @@
 <link rel="icon" href="/favicon-48.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#121A16;--bg2:#18231D;--pine:#22352A;--moss:#5E7F5B;--bone:#EFEBE2;--bone2:#B7B6AA;--orange:#F26B1D;--orange2:#FF8540;--line:#2B3A31}
+:root{--coal:#1c1d1b;--coal2:#2a2b28;--chalk:#ecebe6;--dim:#a9a89f;--yel:#f2c230;--line:#3a3b37}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--bone);font:17px/1.6 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:48px;overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--coal);color:var(--chalk);font:17px/1.6 Archivo,system-ui,sans-serif;padding-bottom:48px;overflow-x:clip}
 a{color:inherit}
-h1,h2,h3,.cond{font-family:"Barlow Condensed",Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.98}
-.w{max-width:1180px;margin:0 auto;padding:0 28px}
-:focus-visible{outline:3px solid var(--orange2);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+h1,h2,h3,.cond{font-family:"Archivo Narrow",Archivo,sans-serif;font-weight:700;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
+.w{max-width:1064px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
 
-.alert{background:var(--orange);color:#1A0E06;font-weight:600;font-size:15px}
-.alert .w{display:flex;justify-content:center;gap:8px;padding-top:9px;padding-bottom:9px;text-align:center;flex-wrap:wrap}
-.alert a{text-decoration:underline;text-underline-offset:3px}
+.storm-bar{background:var(--yel);color:var(--coal);font-weight:600;font-size:15px;text-align:center;padding:9px 16px}
+.storm-bar a{font-weight:700}
+header .w{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
+.name{font-family:"Archivo Narrow";font-weight:700;font-size:22px;text-transform:uppercase;text-decoration:none;letter-spacing:.02em}
+header nav{display:flex;gap:24px;font-size:15px;color:var(--dim)}
+header nav a{text-decoration:none}
+header nav a:hover{color:var(--chalk)}
 
-header.top .w{display:flex;align-items:center;gap:24px;height:78px;border-bottom:1px solid var(--line)}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo .t{font-family:"Barlow Condensed";font-weight:800;font-size:26px;letter-spacing:.02em;text-transform:uppercase;line-height:1}
-.logo .t small{display:block;font-size:13px;letter-spacing:.24em;color:var(--bone2);font-weight:600}
-.tnav{margin-left:auto;display:flex;gap:26px;font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:17px}
-.tnav a{text-decoration:none;color:var(--bone2)}.tnav a:hover{color:var(--bone)}
-.call{background:var(--orange);color:#1A0E06;text-decoration:none;font-family:"Barlow Condensed";font-weight:800;font-size:20px;letter-spacing:.03em;padding:10px 18px;white-space:nowrap}
-.call:hover{background:var(--orange2)}
+.hero{position:relative;min-height:min(80vh,700px);display:flex;align-items:flex-end}
+.hero img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,21,19,.92) 0%,rgba(20,21,19,.55) 40%,rgba(20,21,19,0) 70%)}
+.hero .w{position:relative;z-index:1;width:100%;padding-bottom:56px;display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
+.hero h1{font-size:clamp(38px,5.4vw,58px);max-width:640px}
+.hero p{max-width:520px;margin-top:14px;color:#d8d7d0}
+.callbox{border:2px solid var(--yel);padding:18px 22px;min-width:250px}
+.callbox span{display:block;font-size:14px;color:var(--dim)}
+.callbox a{font-family:"Archivo Narrow";font-weight:700;font-size:30px;text-decoration:none;color:var(--yel)}
 
-.hero{position:relative;overflow:hidden}
-.hero .w{padding-top:64px;padding-bottom:200px;position:relative;z-index:1}
-.hero .k{font-weight:600;color:var(--orange2);letter-spacing:.2em;text-transform:uppercase;font-size:14px}
-.hero h1{font-size:clamp(52px,7.6vw,110px);font-weight:800;margin-top:16px}
-.hero h1 span{color:var(--orange)}
-.hero p{font-size:20px;color:var(--bone2);max-width:30em;margin-top:22px}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.btn{display:inline-block;text-decoration:none;font-family:"Barlow Condensed";font-weight:800;font-size:21px;letter-spacing:.04em;text-transform:uppercase;padding:14px 26px;text-align:center;border:0;cursor:pointer}
-.btn.or{background:var(--orange);color:#1A0E06}.btn.or:hover{background:var(--orange2)}
-.btn.ln{border:2px solid var(--bone2);color:var(--bone)}
-.bigtree{position:absolute;bottom:0;right:max(28px,calc(50% - 560px));width:440px;height:700px;z-index:0;pointer-events:none}
-.bigtree svg{display:block;width:100%;height:100%}
-.ridge{position:absolute;left:0;right:0;bottom:0;height:300px;pointer-events:none}
-.ridge svg{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:max(100%,1200px);height:300px}
+section{padding:80px 0}
+h2{font-size:clamp(30px,3.6vw,40px);margin-bottom:12px}
+.sub{color:var(--dim);max-width:600px;margin-bottom:36px}
 
-.facts{background:var(--bone);color:var(--bg)}
-.facts .w{display:grid;grid-template-columns:repeat(4,1fr)}
-.facts .w>div{padding:26px 20px;border-left:1px solid #CFCAB9}
-.facts .w>div:first-child{border-left:0;padding-left:0}
-.facts .n{font-family:"Barlow Condensed";font-weight:800;font-size:34px;text-transform:uppercase;line-height:1}
-.facts .l{font-size:15px;color:#4A4E46;margin-top:6px}
+.jobs{display:grid;gap:2px;background:var(--line);border:2px solid var(--line)}
+.job{display:grid;grid-template-columns:320px 1fr;background:var(--coal)}
+.job img{height:100%;min-height:220px;object-fit:cover}
+.job div{padding:26px 30px}
+.job h3{font-size:24px;margin-bottom:8px}
+.job dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin-top:14px;font-size:15px}
+.job dt{color:var(--dim)}
 
-section{padding:100px 0}
-.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:48px}
-.sh h2{font-size:clamp(44px,6vw,76px);font-weight:800}
-.sh p{color:var(--bone2);font-size:18px}
+.storm{background:var(--yel);color:var(--coal)}
+.storm .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.storm .sub{color:#4a4120}
+.storm ol{list-style:none;padding:0;counter-reset:s}
+.storm li{counter-increment:s;padding:14px 0 14px 46px;border-top:2px solid rgba(0,0,0,.18);position:relative}
+.storm li::before{content:counter(s);position:absolute;left:0;top:12px;font-family:"Archivo Narrow";font-weight:700;font-size:26px}
+.storm li b{display:block}
+.storm .big{display:inline-block;margin-top:8px;background:var(--coal);color:var(--yel);font-family:"Archivo Narrow";font-weight:700;font-size:24px;padding:12px 20px;text-decoration:none}
+.storm img{margin-top:24px}
 
-.jobs{border-top:1px solid var(--line)}
-.job{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:28px;padding:30px 0;border-bottom:1px solid var(--line);align-items:start}
-.job .no{font-family:"Barlow Condensed";font-weight:800;font-size:44px;color:var(--moss);line-height:1}
-.job h3{font-size:36px;font-weight:800}
-.job p{color:var(--bone2)}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.svc div{padding:22px 0;border-top:1px solid var(--line)}
+.svc h3{font-size:22px;margin-bottom:6px;color:var(--yel)}
+.svc p{color:#cfcec7;font-size:16px}
 
-.storm{background:var(--pine)}
-.storm .w{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
-.storm h2{font-size:clamp(44px,6vw,76px);font-weight:800}
-.storm p{color:var(--bone2);font-size:18px;margin-top:18px}
-.steps{list-style:none;padding:0;counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:16px;padding:20px 0;border-top:1px solid rgba(239,235,226,.15)}
-.steps li:last-child{border-bottom:1px solid rgba(239,235,226,.15)}
-.steps li::before{content:counter(s,decimal-leading-zero);font-family:"Barlow Condensed";font-weight:800;font-size:30px;color:var(--orange);line-height:1.1}
-.steps b{display:block;font-family:"Barlow Condensed";text-transform:uppercase;font-size:24px;letter-spacing:.02em;line-height:1.1}
-.steps span{color:var(--bone2);font-size:16px}
-
-.est .w{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
-.est h2{font-size:clamp(44px,6vw,76px);font-weight:800}
-.est .lead{color:var(--bone2);font-size:18px;margin-top:16px}
-.est .c{margin-top:26px;font-size:18px}
-.est .c a{font-weight:600}
-.est .c p+p{margin-top:6px}
-form{background:var(--bg2);border:1px solid var(--line);padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
-label,.lab{display:block;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--bone2)}
-input,select,textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:16px;text-transform:none;letter-spacing:0;padding:12px 14px;border:1px solid #3A4C40;background:#0E1511;color:var(--bone);border-radius:0}
-textarea{min-height:100px;resize:vertical}
-.full{grid-column:1/-1}
-.chk{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
-.chk label{display:flex;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-size:16px;color:var(--bone);border:1px solid #3A4C40;padding:10px 14px;cursor:pointer}
-.chk input{width:auto;margin:0;accent-color:var(--orange)}
-form .btn{width:100%}
-.msg{grid-column:1/-1;border-left:3px solid var(--orange);padding:10px 14px;background:#0E1511;display:none}
-.msg.on{display:block}
-
-footer{border-top:1px solid var(--line);padding:34px 0;color:var(--bone2);font-size:15px}
-footer .w{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
-
+.est .w{display:grid;grid-template-columns:1fr 1.2fr;gap:56px}
+.est p{color:#cfcec7}
+form{display:grid;gap:14px}
+label{font-size:14px;color:var(--dim);display:grid;gap:5px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px;border:1px solid var(--line);background:var(--coal2);color:var(--chalk);border-radius:0;width:100%}
+textarea{min-height:100px}
+form button{font-family:"Archivo Narrow";font-weight:700;font-size:20px;text-transform:uppercase;background:var(--yel);color:var(--coal);border:0;padding:14px;cursor:pointer}
+.fine{font-size:13px;color:var(--dim)}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:14px;color:var(--dim)}
 .sample{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#000;color:#eee;font:500 13px/1.3 system-ui,sans-serif;text-align:center;padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
-.sample a{color:#9fe8bf}
+.sample a{color:#fff}
 
-@media (max-width:900px){
- .tnav{display:none}.call{margin-left:auto}
- .bigtree{display:none}
- .sh,.storm .w,.est .w{grid-template-columns:1fr}
- .sh{gap:14px}
- .job{grid-template-columns:60px 1fr;gap:8px 18px}
- .job p{grid-column:2}
- .job .no{font-size:34px}
- .facts .w{grid-template-columns:1fr 1fr}
- .facts .w>div{padding:20px 0 20px 16px}
- .facts .w>div:nth-child(odd){border-left:0;padding-left:0}
- .facts .w>div:nth-child(-n+2){border-bottom:1px solid #CFCAB9}
- .hero .w{padding-bottom:180px;padding-top:56px}
- section{padding:72px 0}
+@media (max-width:820px){
+  header nav{display:none}
+  .hero{min-height:560px}
+  .hero::after{background:linear-gradient(to top,rgba(20,21,19,.95) 0%,rgba(20,21,19,.8) 55%,rgba(20,21,19,.35) 100%)}
+  .hero .w{flex-direction:column;align-items:flex-start;padding-bottom:36px}
+  section{padding:56px 0}
+  .job{grid-template-columns:1fr}
+  .job img{min-height:0;aspect-ratio:4/3}
+  .job div{padding:22px 20px}
+  .storm .w,.est .w{grid-template-columns:1fr;gap:28px}
+  .svc{grid-template-columns:1fr}
 }
-@media (max-width:520px){
- .w{padding:0 20px}
- .logo svg{width:34px;height:34px}
- .logo .t{font-size:21px}.logo .t small{font-size:11px;letter-spacing:.16em}
- .call{font-size:17px;padding:9px 12px}
- .call .lg{display:none}
- .job h3{font-size:30px}
- form{grid-template-columns:1fr;padding:22px}
- .btn{width:100%}
-}
-@media (min-width:521px){.call .sm{display:none}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="alert"><div class="w">Tree down after a storm? We pick up day and night. <a href="tel:+18145550187">(814) 555-0187</a></div></div>
-<header class="top"><div class="w">
-  <a class="logo" href="#top" aria-label="Kettle Ridge Tree Service home">
-    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#F26B1D"/><path d="M20 6 L30 20 H25 L33 31 H7 L15 20 H10Z" fill="#121A16"/><rect x="18" y="31" width="4" height="5" fill="#121A16"/></svg>
-    <span class="t">Kettle Ridge<small>Tree Service</small></span>
-  </a>
-  <nav class="tnav" aria-label="Main"><a href="#work">The work</a><a href="#storm">Storm calls</a><a href="#estimate">Estimates</a></nav>
-  <a class="call" href="tel:+18145550187"><span class="lg">(814) 555-0187</span><span class="sm">Call</span></a>
+<div class="storm-bar">Tree down after a storm? Call any hour: <a href="tel:+18145550187">(814) 555-0187</a></div>
+<header><div class="w">
+  <a class="name" href="#">Kettle Ridge Tree Service</a>
+  <nav><a href="#jobs">Recent jobs</a><a href="#storm">Storm calls</a><a href="#services">Services</a><a href="#estimate">Estimates</a></nav>
 </div></header>
 
-<main id="top">
-<section class="hero" style="padding:0">
+<div class="hero">
+  <img src="hero.webp" width="1536" height="1024" alt="A climber high in a large oak, rigging ropes hanging below">
   <div class="w">
-    <p class="k">Tyrone, PA and the Bald Eagle valley</p>
-    <h1>Big trees.<br><span>Tight</span> yards.</h1>
-    <p>Removals, trimming, and stump grinding for the trees that are too close to the house to guess at. Climbed, rigged, and lowered in pieces.</p>
-    <div class="btns"><a class="btn or" href="#estimate">Free estimate</a><a class="btn ln" href="#storm">Storm damage</a></div>
+    <div>
+      <h1>Trees too close to the house to guess at.</h1>
+      <p>Removals, trimming, and stump grinding around Tyrone and the Bald Eagle valley. Climbed, rigged, and lowered in pieces, with a written price before anyone goes up.</p>
+    </div>
+    <div class="callbox"><span>Free estimates</span><a href="tel:+18145550187">(814) 555-0187</a></div>
   </div>
-  <div class="bigtree" aria-hidden="true">
-    <svg viewBox="0 0 400 640">
-      <path d="M318 0 V250" stroke="#B7B6AA" stroke-width="2" stroke-dasharray="2 6"/>
-      <circle cx="318" cy="254" r="6" fill="none" stroke="#F26B1D" stroke-width="3"/>
-      <g fill="#2E4637">
-        <path d="M200 40 L270 170 H240 L300 280 H262 L330 400 H284 L350 520 H50 L116 400 H70 L138 280 H100 L160 170 H130Z"/>
-      </g>
-      <g fill="#22352A"><path d="M200 40 L270 170 H240 L300 280 H262 L330 400 H284 L350 520 H200Z" opacity=".55"/></g>
-      <rect x="186" y="520" width="28" height="120" fill="#3A2A1E"/>
-      <g stroke="#F26B1D" stroke-width="3" stroke-linecap="round"><path d="M150 600 l14 -10 M228 596 l14 -8"/></g>
-    </svg>
-  </div>
-  <div class="ridge" aria-hidden="true">
-    <svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice">
-      <path d="M0 170 L120 110 L230 150 L360 70 L470 130 L600 60 L720 120 L850 80 L980 140 L1100 90 L1200 130 V300 H0Z" fill="#18231D"/>
-      <g fill="#22352A">
-        <path d="M60 300 L95 170 L130 300Z"/><path d="M110 300 L150 140 L190 300Z"/><path d="M180 300 L210 190 L240 300Z"/>
-        <path d="M300 300 L345 150 L390 300Z"/><path d="M370 300 L400 200 L430 300Z"/><path d="M520 300 L560 160 L600 300Z"/>
-        <path d="M640 300 L690 130 L740 300Z"/><path d="M720 300 L750 200 L780 300Z"/><path d="M860 300 L900 170 L940 300Z"/>
-        <path d="M930 300 L975 140 L1020 300Z"/><path d="M1060 300 L1095 190 L1130 300Z"/><path d="M1120 300 L1160 150 L1200 300Z"/>
-      </g>
-      <g fill="#2E4637">
-        <path d="M20 300 L45 230 L70 300Z"/><path d="M240 300 L270 220 L300 300Z"/><path d="M440 300 L470 225 L500 300Z"/>
-        <path d="M600 300 L625 240 L650 300Z"/><path d="M790 300 L820 225 L850 300Z"/><path d="M1010 300 L1040 230 L1070 300Z"/>
-      </g>
-    </svg>
-  </div>
-</section>
+</div>
 
-<div class="facts"><div class="w">
-  <div><p class="n">Insured</p><p class="l">Certificate on request</p></div>
-  <div><p class="n">Free</p><p class="l">Written estimates</p></div>
-  <div><p class="n">Day and night</p><p class="l">Storm calls answered</p></div>
-  <div><p class="n">Cleaned up</p><p class="l">Wood hauled or left split</p></div>
-</div></div>
-
-<section id="work"><div class="w">
-  <div class="sh"><h2>The work.</h2><p>Every job starts with a walk around the tree. You get a written price before anyone climbs.</p></div>
+<section id="jobs"><div class="w">
+  <h2>Recent jobs</h2>
+  <p class="sub">What the work actually looks like. We take a few photos on every job, and you get them too.</p>
   <div class="jobs">
-    <div class="job"><span class="no">01</span><h3>Removal</h3><p>Over the roof, over the lines, between two houses. Taken down in sections and lowered by rope, so nothing drops where it should not.</p></div>
-    <div class="job"><span class="no">02</span><h3>Trimming</h3><p>Deadwood out, limbs lifted off the roof and the driveway, and a crown that lets the wind through.</p></div>
-    <div class="job"><span class="no">03</span><h3>Stump grinding</h3><p>Ground below the grass line and backfilled, so you can mow over it by spring.</p></div>
-    <div class="job"><span class="no">04</span><h3>Lot and line clearing</h3><p>Brush, saplings, and the overgrown fence line, cleared for a new build, a garden, or a view.</p></div>
+    <article class="job">
+      <img src="rounds.webp" width="1536" height="1024" alt="Cut oak rounds stacked in a gravel driveway" loading="lazy">
+      <div>
+        <h3>Red oak over a detached garage</h3>
+        <p>About 80 feet, leaning toward the garage roof. Climbed and taken down in sections, every piece lowered on a rope. The owner kept the wood.</p>
+        <dl><dt>Where</dt><dd>Bellwood</dd><dt>Crew</dt><dd>3, two days</dd><dt>Left behind</dt><dd>Rounds stacked, chips raked out</dd></dl>
+      </div>
+    </article>
+    <article class="job">
+      <img src="storm.webp" width="1536" height="1024" alt="A broken maple limb lying across a fence after a storm" loading="lazy">
+      <div>
+        <h3>Storm limb through a fence</h3>
+        <p>Called at 6 in the morning after the July storm. Limb off the fence by 10, photos to the homeowner for the insurance claim that afternoon.</p>
+        <dl><dt>Where</dt><dd>Tyrone</dd><dt>Crew</dt><dd>2, half a day</dd><dt>Left behind</dt><dd>Wood hauled, fence posts reset</dd></dl>
+      </div>
+    </article>
+    <article class="job">
+      <img src="stump.webp" width="1536" height="1024" alt="A freshly ground stump area covered in wood chips" loading="lazy">
+      <div>
+        <h3>Three stumps out of a front yard</h3>
+        <p>Ground below the grass line and backfilled with topsoil so the owner could seed in the fall.</p>
+        <dl><dt>Where</dt><dd>Warriors Mark</dd><dt>Crew</dt><dd>1, three hours</dd><dt>Left behind</dt><dd>Soil level, ready to seed</dd></dl>
+      </div>
+    </article>
   </div>
 </div></section>
 
 <section id="storm" class="storm"><div class="w">
   <div>
     <h2>Tree on the house?</h2>
-    <p>Call first. If it is on a line, call the power company too and stay back. We will tell you over the phone what is safe and what is not, and when the crew can be there.</p>
-    <div class="btns"><a class="btn or" href="tel:+18145550187">Call (814) 555-0187</a></div>
+    <p class="sub">Call us first. If it's touching a power line, call Penelec too and stay back. A person answers, day or night.</p>
+    <a class="big" href="tel:+18145550187">(814) 555-0187</a>
   </div>
-  <ol class="steps">
-    <li><div><b>You call</b><span>Day or night. A person answers.</span></div></li>
-    <li><div><b>We secure it</b><span>Weight off the roof and a tarp over any hole.</span></div></li>
-    <li><div><b>We clean up</b><span>Cut, chipped, and hauled when it is safe to work.</span></div></li>
-    <li><div><b>Photos for the claim</b><span>Before and after, sent to you for your insurance.</span></div></li>
+  <ol>
+    <li><b>You call</b>We ask where it landed and tell you what's safe until we get there.</li>
+    <li><b>We take the weight off</b>Limbs off the roof and a tarp over any hole, the same day when the roads are open.</li>
+    <li><b>We clean up</b>Cut, chipped, and hauled once it's safe to work.</li>
+    <li><b>You get the photos</b>Before and after, for your insurance claim.</li>
   </ol>
 </div></section>
 
-<section id="estimate" class="est"><div class="w">
-  <div>
-    <h2>Free estimate.</h2>
-    <p class="lead">Send a few details and a time that works. We walk the tree with you and leave a written price.</p>
-    <div class="c">
-      <p><a href="tel:+18145550187">(814) 555-0187</a></p>
-      <p><a href="mailto:office@example.com">office@example.com</a></p>
-      <p>Tyrone, Bellwood, Birmingham, Warriors Mark, and Port Matilda</p>
-    </div>
+<section id="services"><div class="w">
+  <h2>What we do</h2>
+  <p class="sub">Every job starts with a walk around the tree.</p>
+  <div class="svc">
+    <div><h3>Removal</h3><p>Over the roof, over the lines, between two houses. Taken down in sections so nothing drops where it shouldn't.</p></div>
+    <div><h3>Trimming</h3><p>Deadwood out, limbs lifted off the roof and the driveway, and a crown that lets the wind through.</p></div>
+    <div><h3>Stump grinding</h3><p>Ground below the grass line and backfilled, so you can mow over it by spring.</p></div>
+    <div><h3>Lot and line clearing</h3><p>Brush, saplings, and overgrown fence lines, cleared for a new build, a garden, or a view.</p></div>
   </div>
-  <form id="f" novalidate>
-    <label>Name<input name="name" autocomplete="name"></label>
-    <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
-    <label class="full">Address<input name="address" autocomplete="street-address"></label>
-    <div class="full"><p class="lab" id="wl">What do you need?</p>
-      <div class="chk" role="group" aria-labelledby="wl">
-        <label><input type="checkbox" name="w" value="removal">Removal</label>
-        <label><input type="checkbox" name="w" value="trim">Trimming</label>
-        <label><input type="checkbox" name="w" value="stump">Stump</label>
-        <label><input type="checkbox" name="w" value="storm">Storm damage</label>
-      </div>
-    </div>
-    <label class="full">Tell us about the tree<textarea name="notes" placeholder="Big oak leaning toward the garage, about 60 feet..."></textarea></label>
-    <div class="full"><button class="btn or" type="submit">Request my estimate</button></div>
-    <p class="msg" id="m" role="status">Sample only. This form does not send anything.</p>
+</div></section>
+
+<section id="estimate" class="est" style="padding-top:0"><div class="w">
+  <div>
+    <h2>Free estimate</h2>
+    <p>Tell us about the tree and when you're around. We walk it with you and leave a written price.</p>
+    <p style="margin-top:18px"><a href="tel:+18145550187">(814) 555-0187</a><br><a href="mailto:office@example.com">office@example.com</a><br>Tyrone, Bellwood, Birmingham, Warriors Mark, and Port Matilda. Insured; certificate on request.</p>
+  </div>
+  <form onsubmit="return false">
+    <label>Name<input autocomplete="name"></label>
+    <label>Phone<input type="tel" autocomplete="tel"></label>
+    <label>Address<input autocomplete="street-address"></label>
+    <label>What do you need?<select><option>Removal</option><option>Trimming</option><option>Stump grinding</option><option>Storm damage</option><option>Lot or line clearing</option></select></label>
+    <label>Tell us about the tree<textarea></textarea></label>
+    <button type="submit">Request my estimate</button>
+    <p class="fine">Sample only. This form does not send anything.</p>
   </form>
 </div></section>
-</main>
 
-<footer><div class="w"><span>Kettle Ridge Tree Service &middot; Tyrone, PA</span><span><a href="tel:+18145550187">(814) 555-0187</a> &middot; <a href="mailto:office@example.com">office@example.com</a></span></div></footer>
-
+<footer><div class="w">Kettle Ridge Tree Service · Tyrone, PA · (814) 555-0187</div></footer>
 <div class="sample" role="note">Sample design by <a href="/websites/">Unvent Automations</a>. This business is made up.</div>
-<script>
-document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();document.getElementById("m").classList.add("on")});
-</script>
 </body>
 </html>
