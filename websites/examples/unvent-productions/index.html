@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Unvent Productions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ground: #0F0F0D; --raised: #181815; --ink: #ECE7DD; --muted: #9C978C;
+    --rule: #2A2925; --accent: #D9A441;
+    --serif: "Instrument Serif", Georgia, serif; --sans: "Inter Tight", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 400 16px/1.65 var(--sans); }
+  a { color: inherit; }
+  img { display: block; max-width: 100%; height: auto; }
+  .wrap { max-width: 1064px; margin: 0 auto; padding: 0 24px; }
+
+  header { border-bottom: 1px solid var(--rule); }
+  header .wrap { display: flex; align-items: baseline; justify-content: space-between; padding-top: 22px; padding-bottom: 18px; }
+  .mark { font: 400 22px/1 var(--serif); text-decoration: none; }
+  nav a { margin-left: 28px; color: var(--muted); text-decoration: none; font-size: 15px; }
+  nav a:hover { color: var(--ink); }
+
+  .hero { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: end; padding: 72px 0 96px; }
+  .hero figure { margin: 0; }
+  .hero figcaption, .cap { color: var(--muted); font-size: 13px; margin-top: 10px; line-height: 1.5; }
+  h1 { font: 400 54px/1.08 var(--serif); margin: 0 0 24px; letter-spacing: -0.01em; max-width: 13em; }
+  .lede { color: var(--muted); max-width: 30em; margin: 0 0 32px; font-size: 17px; }
+  .action { display: inline-block; background: var(--accent); color: #17130A; text-decoration: none; font-weight: 500; padding: 13px 20px; border-radius: 2px; }
+  .action:hover { background: #E6B456; }
+
+  section { padding: 88px 0; border-top: 1px solid var(--rule); }
+  h2 { font: 400 34px/1.15 var(--serif); margin: 0 0 12px; }
+  .intro { color: var(--muted); margin: 0 0 40px; max-width: 34em; }
+
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-weight: 500; color: var(--muted); font-size: 13px; padding: 0 16px 12px 0; border-bottom: 1px solid var(--rule); }
+  td { padding: 18px 16px 18px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  td.thumb { width: 64px; }
+  td.thumb img { width: 48px; border-radius: 2px; }
+  td.title a { font: 400 22px/1.2 var(--serif); text-decoration: none; }
+  td.title a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  td.title p { margin: 6px 0 0; color: var(--muted); font-size: 15px; max-width: 32em; }
+  td.meta { color: var(--muted); font-size: 15px; white-space: nowrap; }
+
+  .sheet { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+  dl { margin: 0; }
+  dt { color: var(--muted); font-size: 13px; margin-top: 20px; }
+  dt:first-child { margin-top: 0; }
+  dd { margin: 4px 0 0; }
+
+  .set { display: grid; grid-template-columns: 7fr 5fr; gap: 24px; }
+  .set .stack { display: grid; gap: 24px; }
+  .set img { width: 100%; object-fit: cover; border-radius: 2px; }
+  .set .tall img { aspect-ratio: 4 / 3; }
+
+  .people { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .people img { aspect-ratio: 1; object-fit: cover; filter: grayscale(1); border-radius: 2px; margin-bottom: 16px; }
+  .people h3 { font: 400 22px/1.2 var(--serif); margin: 0; }
+  .people .role { color: var(--muted); font-size: 14px; margin: 2px 0 10px; }
+  .people p { margin: 0; font-size: 15px; }
+
+  footer { border-top: 1px solid var(--rule); padding: 40px 0 96px; color: var(--muted); font-size: 15px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  footer a { margin-left: 24px; }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; background: #000; color: #CFCAC0; font-size: 12px; text-align: center; padding: 8px 12px; }
+
+  @media (max-width: 760px) {
+    header .wrap { padding-top: 16px; padding-bottom: 14px; }
+    nav a { margin-left: 16px; font-size: 14px; }
+    .hero { grid-template-columns: 1fr; gap: 28px; padding: 32px 0 64px; }
+    .hero figure { order: 2; max-width: 320px; }
+    h1 { font-size: 38px; }
+    section { padding: 64px 0; }
+    h2 { font-size: 29px; }
+    thead, td.thumb { display: none; }
+    tr { display: block; padding: 18px 0; border-bottom: 1px solid var(--rule); }
+    td { display: block; padding: 0; border: 0; }
+    td.meta { display: inline; white-space: normal; font-size: 14px; }
+    td.meta br { display: none; }
+    td.title { margin-bottom: 8px; }
+    td.meta + td.meta::before { content: " \00B7  "; }
+    .sheet, .set, .people { grid-template-columns: 1fr; gap: 32px; }
+    footer a { margin-left: 0; margin-right: 20px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="mark" href="#">Unvent Productions</a>
+    <nav><a href="#slate">Slate</a><a href="#people">About</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <figure>
+      <img src="img/slate-the-space-messenger-poster.webp" width="800" height="1200" alt="Poster for The Space Messenger, a short sci-fi drama">
+      <figcaption>The Space Messenger. Shot in 6K in Savannah, Georgia, 2024.</figcaption>
+    </figure>
+    <div>
+      <h1>Our last short won Best Sci-Fi at the RED Movie Awards. Three more films are in development.</h1>
+      <p class="lede">A thirteen-minute film about two delivery machines that feel something for the first time. Next: a coming-of-age series, an island thriller, and a romantic comedy set in Hawaii.</p>
+      <a class="action" href="https://unventproductions.com/film/the-space-messenger">Watch The Space Messenger</a>
+    </div>
+  </div>
+</main>
+
+<section id="slate">
+  <div class="wrap">
+    <h2>The slate</h2>
+    <p class="intro">Three finished, three in development. The development pitches are private; ask for a password.</p>
+    <table>
+      <thead><tr><th></th><th>Title</th><th>Form</th><th>Where it stands</th></tr></thead>
+      <tbody>
+        <tr><td class="thumb"><img src="img/slate-freeze-frame-poster.webp" width="800" height="1200" alt="Freeze Frame poster"></td>
+          <td class="title"><a href="https://unventproductions.com/slate/freeze-frame">Freeze Frame</a><p>A teenage filmmaker with dissociative episodes starts at a new school and makes a short film with a misfit crew after the death of his brother.</p></td>
+          <td class="meta">Limited series<br>Coming of age</td><td class="meta">In development</td></tr>
+        <tr><td class="thumb"><img src="img/slate-ace-of-hearts-poster.webp" width="1024" height="1536" alt="Ace of Hearts poster"></td>
+          <td class="title"><a href="https://unventproductions.com/slate/ace-of-hearts">Ace of Hearts</a><p>Five friends on a spring break island let a magnetic local girl into their circle. By the time they see what she is, the last boat is gone.</p></td>
+          <td class="meta">Feature<br>Thriller</td><td class="meta">In development</td></tr>
+        <tr><td class="thumb"><img src="img/slate-plus-one-poster.webp" width="1024" height="1536" alt="Plus One poster"></td>
+          <td class="title"><a href="https://unventproductions.com/slate/plus-one">Plus One</a><p>A romance novelist who has stopped believing in love has to bring a date to Hawaii or pay for the whole trip, so he talks a bartender into faking it.</p></td>
+          <td class="meta">Feature<br>Romantic comedy</td><td class="meta">In development</td></tr>
+        <tr><td class="thumb"><img src="img/slate-the-space-messenger-poster.webp" width="800" height="1200" alt="The Space Messenger poster"></td>
+          <td class="title"><a href="https://unventproductions.com/film/the-space-messenger">The Space Messenger</a><p>Two machines break away from their duties when they feel real emotion for the first time.</p></td>
+          <td class="meta">Short, 12:59<br>Sci-fi drama</td><td class="meta">Finished, 2024</td></tr>
+        <tr><td class="thumb"><img src="img/slate-icebreaker-poster.webp" width="800" height="1200" alt="Icebreaker poster"></td>
+          <td class="title"><a href="https://unventproductions.com/slate">Icebreaker</a><p>One stop on the way to a first date is all it takes for the night to go wrong.</p></td>
+          <td class="meta">Short<br>Thriller</td><td class="meta">Finished, 2023</td></tr>
+        <tr><td class="thumb"><img src="img/slate-vaders-vault-poster.webp" width="1024" height="1536" alt="Vader's Vault poster"></td>
+          <td class="title"><a href="https://unventproductions.com/slate">Vader's Vault: Movie Magic Made Real</a><p>An ad for a company that builds real lightsabers, shot like the films that made people want one.</p></td>
+          <td class="meta">Commercial<br>Sci-fi</td><td class="meta">Finished, 2022</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The Space Messenger, on paper</h2>
+    <p class="intro">Written and directed by Dawson Cifarelli, produced by Brandon Shin. The short has since become a feature; that pitch is private.</p>
+    <div class="sheet">
+      <dl>
+        <dt>RED Movie Awards</dt><dd>Best Sci-Fi</dd>
+        <dt>Canadian Cinematography Awards</dt><dd>Best Producer, Best Editing, and Best Sound</dd>
+        <dt>European Cinematography Awards</dt><dd>Best Student Director, Best Producer, and Best Sound</dd>
+        <dt>Los Angeles Cinematography Awards</dt><dd>Best Student Cinematographer</dd>
+        <dt>Official selection</dt><dd>SCAD Savannah Film Festival, Huhtamo International Film Festival</dd>
+      </dl>
+      <dl>
+        <dt>Director of photography</dt><dd>Fenn David</dd>
+        <dt>Music</dt><dd>Andrew Cronin</dd>
+        <dt>Cast</dt><dd>Jolene Mafnas, Joshua Blayne, and Robert Love</dd>
+        <dt>Shot on</dt><dd>6K, Savannah, Georgia</dd>
+        <dt>Sound</dt><dd>5.1, with stereo, binaural, and 7.1 available</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>On set</h2>
+    <p class="intro">From our own shoots.</p>
+    <div class="set">
+      <figure style="margin:0"><img src="img/bts-05.webp" width="1200" height="900" alt="Camera operator marking focus distance with a tape measure between parked cars"><figcaption class="cap">Measuring focus marks between takes.</figcaption></figure>
+      <div class="stack">
+        <figure class="tall" style="margin:0"><img src="img/bts-01.webp" width="1200" height="900" alt="Camera rig and monitor on the deck of a sailboat at a dock"><figcaption class="cap">Rigging on a sailboat at the dock.</figcaption></figure>
+        <figure class="tall" style="margin:0"><img src="img/bts-09.webp" width="1200" height="900" alt="Mixing console and studio monitors in a sound room"><figcaption class="cap">In the mix room.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="people">
+  <div class="wrap">
+    <h2>Who runs it</h2>
+    <p class="intro">Three founders. Brandon handles the business, Cody runs production, and Ethan covers legal.</p>
+    <div class="people">
+      <div><img src="img/team-brandon-shin.webp" width="1200" height="1200" alt="Brandon Shin"><h3>Brandon Shin</h3><p class="role">Co-CEO, business and strategy</p><p>SCAD graduate and award-winning producer. Produced The Space Messenger.</p></div>
+      <div><img src="img/team-cody-jacobs.webp" width="1200" height="1200" alt="Cody Jacobs"><h3>Cody Jacobs</h3><p class="role">Co-CEO, production</p><p>Bilingual film student at NYU.</p></div>
+      <div><img src="img/team-ethan-deeds.webp" width="1200" height="1200" alt="Ethan Deeds"><h3>Ethan Deeds</h3><p class="role">Board executive, legal</p><p>Law student at Penn State.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <span>Working on something? Tell us. Everything that comes through gets read.</span>
+    <span><a href="https://unventproductions.com/contact">Send a message</a><a href="https://www.instagram.com/unventproductions/" rel="noopener">Instagram</a></span>
+  </div>
+</footer>
+<div class="bar">Concept redesign by Unvent Automations. Not the live site.</div>
+</body>
+</html>

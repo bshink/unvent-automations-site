@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Placecard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ground: #F5ECE7; --paper: #FBF6F2; --ink: #1D1613; --muted: #6E5F58; --rule: #E2D3CB;
+    --accent: #6E2622; --serif: "Bodoni Moda", Georgia, serif; --sans: "Inter Tight", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 400 16px/1.65 var(--sans); }
+  a { color: inherit; }
+  img { display: block; max-width: 100%; height: auto; }
+  .wrap { max-width: 1064px; margin: 0 auto; padding: 0 24px; }
+
+  .top { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; min-height: 100svh; }
+  .top .text { display: flex; flex-direction: column; padding: 28px 64px 64px max(24px, calc((100vw - 1064px) / 2 + 24px)); }
+  .mark { font: 500 24px/1 var(--serif); text-decoration: none; letter-spacing: -0.01em; }
+  .signin { font-size: 15px; color: var(--muted); text-decoration: none; margin-left: 24px; }
+  .row { display: flex; align-items: baseline; justify-content: space-between; }
+  .top .body { margin-top: auto; padding-top: 64px; }
+  h1 { font: 500 52px/1.08 var(--serif); letter-spacing: -0.015em; margin: 0 0 24px; max-width: 10em; }
+  .lede { color: var(--muted); font-size: 17px; max-width: 27em; margin: 0 0 32px; }
+  .action { display: inline-block; background: var(--accent); color: #FBF6F2; text-decoration: none; font-weight: 500; padding: 13px 22px; border-radius: 2px; }
+  .action:hover { background: #5A1E1B; }
+  .others { margin: 22px 0 0; font-size: 15px; color: var(--muted); }
+  .others a { color: var(--ink); text-underline-offset: 3px; }
+  .top figure { margin: 0; position: relative; }
+  .top figure img { width: 100%; height: 100%; object-fit: cover; }
+  .top figcaption { position: absolute; left: 20px; bottom: 16px; color: #fff; font-size: 13px; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+
+  section { padding: 96px 0; }
+  h2 { font: 500 36px/1.12 var(--serif); letter-spacing: -0.01em; margin: 0 0 14px; max-width: 16em; }
+  .intro { color: var(--muted); max-width: 34em; margin: 0 0 48px; }
+
+  .sides { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--ink); }
+  .sides div { padding: 22px 28px 0 0; }
+  .sides div + div { padding-left: 28px; border-left: 1px solid var(--rule); }
+  .sides h3 { font: italic 500 26px/1.2 var(--serif); margin: 0 0 10px; }
+  .sides p { margin: 0 0 12px; }
+  .sides a { font-size: 15px; text-underline-offset: 3px; }
+
+  .phones { background: var(--paper); }
+  .phones .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .phones figure { margin: 0; }
+  .phones img { width: 100%; max-width: 300px; }
+  .phones figcaption { margin-top: 14px; font-size: 15px; }
+  .phones .note { color: var(--muted); font-size: 13px; margin-top: 32px; }
+
+  .ledger { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--ink); }
+  .ledger h3 { font: 500 15px/1.4 var(--sans); margin: 18px 0 8px; color: var(--muted); }
+  .ledger ul { list-style: none; margin: 0; padding: 0; }
+  .ledger li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .ledger > div:first-child li { color: var(--muted); text-decoration: line-through; text-decoration-color: rgba(110,95,88,.5); }
+  .ledger > div + div { padding-left: 40px; }
+  .ledger > div:first-child { padding-right: 40px; }
+
+  .nights { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; align-items: start; }
+  .nights img { width: 100%; object-fit: cover; border-radius: 2px; aspect-ratio: 3 / 4; }
+  .nights .cap { color: var(--muted); font-size: 13px; margin-top: 12px; grid-column: 1 / -1; }
+
+  .close { border-top: 1px solid var(--rule); }
+  .close .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: end; }
+  .price { font: 500 30px/1.25 var(--serif); margin: 0 0 8px; }
+
+  footer { padding: 32px 0 96px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule); }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; background: #1D1613; color: #E9DDD6; font-size: 12px; text-align: center; padding: 8px 12px; z-index: 5; }
+
+  @media (max-width: 820px) {
+    .top { grid-template-columns: 1fr; min-height: 0; }
+    .top .text { padding: 18px 24px 40px; }
+    .top .body { padding-top: 40px; }
+    .top figure { aspect-ratio: 4 / 5; }
+    h1 { font-size: 38px; }
+    h2 { font-size: 30px; }
+    section { padding: 64px 0; }
+    .sides, .ledger, .close .grid { grid-template-columns: 1fr; gap: 0; }
+    .sides div, .sides div + div { padding: 20px 0; border-left: 0; border-bottom: 1px solid var(--rule); }
+    .ledger > div + div, .ledger > div:first-child { padding: 0 0 24px; }
+    .phones .grid { grid-template-columns: 1fr; gap: 40px; }
+    .phones img { max-width: 260px; }
+    .nights { grid-template-columns: 1fr 1fr; }
+    .nights img:first-child { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+    .close .grid { gap: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="text">
+    <div class="row">
+      <a class="mark" href="#">Placecard</a>
+      <span><a class="signin" href="#how">How it works</a><a class="signin" href="https://joinplacecard.com/">Sign in</a></span>
+    </div>
+    <div class="body">
+      <h1>Where Los Angeles hosts and sponsors book creators.</h1>
+      <p class="lede">Post an event or an offer, choose the creators you want, sign the agreement in the app, approve the posts, and see the results. Every creator is approved by a person.</p>
+      <a class="action" href="https://joinplacecard.com/">Host an event</a>
+      <p class="others">Creator? <a href="https://joinplacecard.com/">Apply here</a>, always free. Sponsor? <a href="https://joinplacecard.com/">Start here</a>.</p>
+    </div>
+  </div>
+  <figure>
+    <img src="img/moments-01.webp" width="830" height="1100" alt="Guests in tennis whites on an outdoor tennis court at a daytime event">
+    <figcaption>From a past night.</figcaption>
+  </figure>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <h2>Pick the side you're on.</h2>
+    <p class="intro">Placecard connects the people who throw events, the brands that bring something to them, and the creators who show up and post.</p>
+    <div class="sides">
+      <div><h3>Hosts</h3><p>Restaurants, bars, hotels, clubs, and event coordinators post their events and choose which creators come.</p><a href="https://joinplacecard.com/">From $49.99 a month</a></div>
+      <div><h3>Sponsors</h3><p>Brands, vendors, and instructors trade products, services, or classes for creator content and exposure.</p><a href="https://joinplacecard.com/">Join as a sponsor</a></div>
+      <div><h3>Creators</h3><p>Models and content creators ask for a spot at events and work with sponsors. Every application is read by a person.</p><a href="https://joinplacecard.com/">Apply, free</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="phones">
+  <div class="wrap">
+    <h2>From the request to the post, on one phone.</h2>
+    <p class="intro">Once a creator is approved, every open event in Los Angeles is in one feed.</p>
+    <div class="grid">
+      <figure><img src="img/sales-creator-feed.webp" width="682" height="1502" alt="Placecard events feed listing open events in Los Angeles"><figcaption>Find events and request a spot.</figcaption></figure>
+      <figure><img src="img/sales-agreement-sign.webp" width="682" height="1502" alt="Creator collab agreement waiting for a signature in the app"><figcaption>Sign the agreement in the app.</figcaption></figure>
+      <figure><img src="img/sales-creator-post.webp" width="682" height="1502" alt="Post window with the tags and deadline for a brunch tasting"><figcaption>Post, and get it approved.</figcaption></figure>
+    </div>
+    <p class="note">Names and events in the app screens are examples.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Trade the group chat for one link.</h2>
+    <p class="intro">What a host's week looks like before Placecard, and after.</p>
+    <div class="ledger">
+      <div><h3>Before</h3><ul><li>Hundreds of DMs to sort</li><li>A spreadsheet of who said yes</li><li>Terms lost in a text thread</li><li>Guessing who actually showed up</li></ul></div>
+      <div><h3>With Placecard</h3><ul><li>One link to share</li><li>Requests in one place, approved by you</li><li>Agreements signed in the app</li><li>Who came and what they posted, in one report you can download</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Moments from past nights.</h2>
+    <div class="nights">
+      <img src="img/moments-03.webp" width="734" height="1100" alt="Crowd of guests at an outdoor tennis court event">
+      <img src="img/moments-05.webp" width="769" height="1022" alt="Three guests holding tennis rackets">
+      <img src="img/moments-08.webp" width="548" height="685" alt="Two guests with a small dog at an evening event">
+      <p class="cap">From past nights.</p>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="price">From $49.99 a month for hosts. Free for creators, always.</p>
+        <p class="intro" style="margin:0">Nothing is charged until you choose a plan.</p>
+      </div>
+      <div>
+        <p style="margin:0 0 20px">Running events? Tell us about your venue or your next event. A person from our team will show you how Placecard works and set up your first event with you.</p>
+        <a href="https://joinplacecard.com/" style="text-underline-offset:3px">Get a walkthrough</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Placecard, Los Angeles.</div></footer>
+<div class="bar">Concept redesign by Unvent Automations. Not the live site.</div>
+</body>
+</html>

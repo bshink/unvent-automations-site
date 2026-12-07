@@ -23,7 +23,7 @@
 - [Home](https://unventautomations.com/): what we build, how an engagement works, and common questions
 - [Who we are](https://unventautomations.com/about/): the people and how an engagement runs
 - [Demos](https://unventautomations.com/demos/): working demos on real public records: new pool permits, hail-damaged blocks, and busy construction sites
-- [Websites](https://unventautomations.com/websites/): a new website for a local business, built and run for them, with sample designs
+- [Websites](https://unventautomations.com/websites/): a new website for a local business, built and run for them, with example designs
 
 ## Contact
 - Book a 30-minute call: https://calendly.com/andre-unventautomations/30min
